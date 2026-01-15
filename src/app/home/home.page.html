@@ -1,0 +1,22 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-button (click)="performBackgroundFetch()" expand="full" >Perform Background Call</ion-button>
+  <ion-button (click)="performBackgroundFetchPOST()" expand="full" >Perform Background POST Call</ion-button>
+
+  <ion-item *ngIf="user">
+    <ion-avatar slot="start">
+      <img [src]="user.picture.thumbnail" />
+    </ion-avatar>
+    <ion-label>
+      <h2>{{ user.name.first }} {{user.name.last}}</h2>
+      <p>{{ user.email }}</p>
+    </ion-label>
+  </ion-item>
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "BackgroundRunnerFetchPost",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
